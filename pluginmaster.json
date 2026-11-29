@@ -82,7 +82,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/FriendListFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/FriendListFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/FriendListFrenzy",
-    "DownloadCount": 17,
+    "DownloadCount": 18,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/FriendListFrenzy/main/images/icon.png",
     "Tags": [
       "Friend",
@@ -107,7 +107,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/PetFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/PetFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/PetFrenzy",
-    "DownloadCount": 97,
+    "DownloadCount": 104,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/PetFrenzy/main/images/icon.png",
     "Tags": [
       "Pet",
