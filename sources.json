@@ -43,5 +43,21 @@
       "RepoUrl": "https://github.com/n0way02/PetFrenzy",
       "DalamudApiLevel": 15
     }
+  },
+  {
+    "name": "FrenzyTweaks",
+    "url": "https://raw.githubusercontent.com/n0way02/FrenzyTweaks/main/pluginmaster.json",
+    "defaults": {
+      "RepoUrl": "https://github.com/n0way02/FrenzyTweaks",
+      "DalamudApiLevel": 15
+    }
+  },
+  {
+    "name": "HousingFrenzy",
+    "url": "https://raw.githubusercontent.com/n0way02/HousingFrenzy/main/pluginmaster.json",
+    "defaults": {
+      "RepoUrl": "https://github.com/n0way02/HousingFrenzy",
+      "DalamudApiLevel": 15
+    }
   }
 ]
