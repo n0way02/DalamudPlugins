@@ -3,7 +3,7 @@
     "Author": "n0way02",
     "Name": "FateFrenzy",
     "InternalName": "FateFrenzy",
-    "AssemblyVersion": "1.8.8.33",
+    "AssemblyVersion": "1.8.8.32",
     "Punchline": "FATEs, farmed for you with frenzy!",
     "Description": "Farms FATEs for you: tick the zones, and the plugin teleports in, finds active FATEs, and runs them in a loop, with Lifestream support for instance, world, and local crystal navigation.",
     "ApplicableVersion": "any",
@@ -12,7 +12,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/FateFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/FateFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/FateFrenzy",
-    "DownloadCount": 232,
+    "DownloadCount": 280,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/FateFrenzy/main/FateFrenzy/Images/Icon.png",
     "Tags": [
       "FATE",
@@ -107,7 +107,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/PetFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/PetFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/PetFrenzy",
-    "DownloadCount": 190,
+    "DownloadCount": 205,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/PetFrenzy/main/images/icon.png",
     "Tags": [
       "Pet",
@@ -121,31 +121,5 @@
       "Namazu"
     ],
     "Changelog": "v1.3.0.1: Fixed Ultimate Raid TerritoryType IDs (UWU=777, TEA=887, DSR=968, TOP=1122, FRU=1238) so clearing DSR/TOP grants the exact right achievement, plus automatic one-time migration for players who cleared DSR/TOP on v1.3.0.0!"
-  },
-  {
-    "Author": "n0way02",
-    "Name": "FrenzyTweaks",
-    "InternalName": "FrenzyTweaks",
-    "AssemblyVersion": "1.1.5.0",
-    "Punchline": "All-in-One FFXIV QoL Suite — RAM & VRAM Ultra-Potato Optimizer, Allied Societies & Keybound Brawler!",
-    "Description": "Modular All-in-One Quality-of-Life & Performance suite for FFXIV (Dalamud) with a modern royal-purple sidebar UI. Includes: RAM & VRAM Optimizer (K32EmptyWorkingSet + DXGI Trim + Live GPU VRAM Monitor + Reversible Ultra-Potato VRAM Saver + PS1 Smooth 3D Textures DX11 mip-skip hook + Tiny Background Window + Background CPU Saver), Allied Societies / Beast Tribes daily auto-runner, and Keybound Brawler auto-typer & Auto-Loop farmer. Bilingual EN / PT-BR UI.",
-    "Changelog": "v1.1.5.0: Added Ultra-Potato Mode (everything OFF by default)! Includes Instant PS1 Smooth 3D Textures DX11 PSSetSamplers LOD hook (no teleport needed, keeps UI/fonts/icons crisp), Automatic Tiny Window in Background for Windowed & Borderless (360x202 to cut ~80-90% of render-target VRAM and auto-restore on focus), and expanded Ultra-Potato SystemConfig profile!",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": 15,
-    "RepoUrl": "https://github.com/n0way02/FrenzyTweaks",
-    "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/FrenzyTweaks",
-    "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/FrenzyTweaks",
-    "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/FrenzyTweaks",
-    "IconUrl": "https://raw.githubusercontent.com/n0way02/FrenzyTweaks/main/images/icon.png",
-    "Tags": [
-      "Tweaks",
-      "QoL",
-      "Performance",
-      "RAM",
-      "Multi-Box",
-      "Allied Societies",
-      "Keybound Brawler",
-      "Automation"
-    ]
   }
 ]
