@@ -1,61 +1,52 @@
-# ⚡ n0way02's Dalamud Plugin Repository
+<h1 align="center">n0way Plugins — Unified FFXIV Dalamud Repository</h1>
 
-[![Dalamud API 15](https://img.shields.io/badge/Dalamud-API%2015-blue.svg)](https://dalamud.dev/)
-[![Website](https://img.shields.io/badge/Website-n0wayplugins.discloud.app-6410C9.svg)](https://n0wayplugins.discloud.app/)
-[![Fate Tracker](https://img.shields.io/badge/Fate%20Tracker-Live-FFE600.svg)](https://n0wayplugins.discloud.app/tracker)
-[![Ko-fi Support](https://img.shields.io/badge/Support%20me-Ko--fi-ff5e5b.svg)](https://ko-fi.com/n0way02)
+<p align="center">
+  <strong>One single custom repository URL for all n0way02 Final Fantasy XIV (Dalamud API 15) plugins.</strong><br/>
+  Auto-synced hourly via GitHub Actions with live download tracking and instant updates.
+</p>
 
-Official unified **Dalamud Custom Plugin Repository** for all Final Fantasy XIV plugins developed by **n0way02**.
-
-🌐 **Official Website & Plugin Hub:** [https://n0wayplugins.discloud.app/](https://n0wayplugins.discloud.app/)  
-📡 **FateFrenzy Live Web Tracker:** [https://n0wayplugins.discloud.app/tracker](https://n0wayplugins.discloud.app/tracker)
-
-Add this single URL once in Dalamud to access and automatically update all plugins below (plus any future releases).
+<p align="center">
+  <a href="https://n0wayplugins.discloud.app"><img src="https://img.shields.io/badge/Website-n0way_Plugins_Hub-6410C9?style=for-the-badge" alt="n0way Plugins Hub" /></a>
+  <img src="https://img.shields.io/badge/Dalamud-API_15-FFE600?style=for-the-badge" alt="API 15" />
+  <a href="https://ko-fi.com/n0way02"><img src="https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
+</p>
 
 ---
 
-## 📥 How to Install (Dalamud)
+## Quick Installation
 
-1. Open Dalamud Settings in-game by typing `/xlsettings` in chat.
-2. Go to the **Experimental** tab.
-3. Under **Custom Plugin Repositories**, paste the following URL:
-   ```text
-   https://raw.githubusercontent.com/n0way02/DalamudPlugins/main/pluginmaster.json
+1. In-game, type `/xlsettings` and open the **Experimental** tab.
+2. Under **Custom Plugin Repositories**, paste:
    ```
-4. Click the **`+`** button to add it, then click **Save and Close**.
-5. Open the Plugin Installer (`/xlplugins`), search for the plugin you want, and click **Install**.
+   https://n0wayplugins.discloud.app/repo.json
+   ```
+   *(Direct GitHub fallback: `https://raw.githubusercontent.com/n0way02/DalamudPlugins/main/pluginmaster.json`)*
+3. Click **`+`** and **Save**.
+4. Open `/xlplugins` and install any plugin below!
 
 ---
 
-## 🧩 Included Plugins
+## Included Plugins
 
-| Plugin | Internal Name | Description | Repository |
-| :--- | :--- | :--- | :--- |
-| **FateFrenzy** | `FateFrenzy` | Fully automated FATE farming plugin with pathfinding, instance/world hopping, voucher trading, retainer market listing, Discord alerts, and live web tracker. | [n0way02/FateFrenzy](https://github.com/n0way02/FateFrenzy) |
-| **Digitas Automatizados** | `KeyboundTyper` | Smart auto-typer and Auto-Loop farmer for the Gold Saucer **Keybound Brawler** minigame (FFXIV x FFVII). | [n0way02/DigitasAutomatizados](https://github.com/n0way02/DigitasAutomatizados) |
-| **SubFrenzy** | `SubFrenzy` | Automatic Submarine Gil & Salvaged Accessories tracker by day, month, year, and character — AutoRetainer Multi-Mode friendly with bar charts and EN/PT-BR UI. | [n0way02/SubFrenzy](https://github.com/n0way02/SubFrenzy) |
-| **FriendList Frenzy** | `FriendListFrenzy` | Modern Friend List manager with custom groups, nicknames, notes, Last Seen tracking, protected favorites, and safe Bulk Friend Removal. | [n0way02/FriendListFrenzy](https://github.com/n0way02/FriendListFrenzy) |
-| **PetFrenzy** | `PetFrenzy` | Animated Eorzea Tamagotchi companion (Carbuncle, Fat Cat, Moogle, Namazu) that hatches from an egg and reacts live to your FFXIV gameplay! | [n0way02/PetFrenzy](https://github.com/n0way02/PetFrenzy) |
-
----
-
-## 🔄 Auto-Sync Architecture
-
-This repository acts as a lightweight catalog hub:
-- Each plugin maintains its own source code, releases (`latest.zip`), and `pluginmaster.json` in its own repository.
-- [`sources.json`](sources.json) lists all plugin feeds included in this unified repo.
-- A GitHub Action ([`sync-plugins.yml`](.github/workflows/sync-plugins.yml)) runs hourly (and on-demand via **Actions → Sync Plugin Repository → Run workflow**) to pull the latest versions and update [`pluginmaster.json`](pluginmaster.json) automatically.
-
-### Adding a New Plugin
-
-1. Add the new plugin's `pluginmaster.json` raw URL to [`sources.json`](sources.json).
-2. Push to `main` (or run `node scripts/sync-plugins.mjs` locally).
-3. The workflow automatically updates [`pluginmaster.json`](pluginmaster.json) and publishes the new plugin to everyone using this repo URL.
+| Icon | Plugin | Description | Command | Repository |
+| :---: | --- | --- | --- | :---: |
+| <img src="https://raw.githubusercontent.com/n0way02/FateFrenzy/main/FateFrenzy/Images/Icon.png" width="44" /> | **FateFrenzy** | Automated FATE farming, Bicolor Gemstone vouchers, mount exchange & live web GPS telemetry. | `/ff` | [GitHub ↗](https://github.com/n0way02/FateFrenzy) |
+| <img src="https://raw.githubusercontent.com/n0way02/PetFrenzy/main/images/icon.png" width="44" /> | **PetFrenzy** | Animated Eorzea Tamagotchi with turn-based Job PvP, 52 achievements (all 7 Ultimates!), Cloud Save & 8-player Mini-Bosses. | `/pet` | [GitHub ↗](https://github.com/n0way02/PetFrenzy) |
+| <img src="https://raw.githubusercontent.com/n0way02/FrenzyTweaks/main/images/icon.png" width="44" /> | **FrenzyTweaks** | All-in-one QoL & performance suite: RAM/VRAM Ultra-Potato Optimizer (PS1 textures + tiny background window), Allied Societies & Keybound Brawler. | `/ftweaks` | [GitHub ↗](https://github.com/n0way02/FrenzyTweaks) |
+| <img src="https://raw.githubusercontent.com/n0way02/HousingFrenzy/main/images/icon.png" width="44" /> | **HousingFrenzy** | MakePlace `.list.txt`/`.json` shopping list, ownership scan, NPC vs. Universalis DC-wide comparison & Auto-Buyer. | `/hf` | [GitHub ↗](https://github.com/n0way02/HousingFrenzy) |
+| <img src="https://raw.githubusercontent.com/n0way02/TexFrenzy/main/images/icon.png" width="44" /> | **TexFrenzy** | In-game Photoshop-style Texture Studio & Mod Merger — combine tattoos, Au Ra scales & body mods with live Penumbra preview. | `/texfrenzy` | [GitHub ↗](https://github.com/n0way02/TexFrenzy) |
+| <img src="https://raw.githubusercontent.com/n0way02/SubFrenzy/main/images/icon.png" width="44" /> | **SubFrenzy** | Automatic Submarine Gil & Salvaged accessories tracker by day, month, year & character with AutoRetainer Multi-Mode support. | `/sf` | [GitHub ↗](https://github.com/n0way02/SubFrenzy) |
+| <img src="https://raw.githubusercontent.com/n0way02/FriendListFrenzy/main/images/icon.png" width="44" /> | **FriendList Frenzy** | Enhanced Friend List with native in-game Friend Groups bulk sync, nicknames, notes, Last Seen & safe Bulk Removal. | `/flf` | [GitHub ↗](https://github.com/n0way02/FriendListFrenzy) |
+| <img src="https://raw.githubusercontent.com/n0way02/DigitasAutomatizados/main/images/icon.png" width="44" /> | **Digitas Automatizados** | Smart auto-typer and Auto-Loop MGP farmer for the Gold Saucer Keybound Brawler minigame. | `/kbtyper` | [GitHub ↗](https://github.com/n0way02/DigitasAutomatizados) |
 
 ---
 
-## ☕ Support
+## How Sync Works
 
-If these plugins save you time and enhance your experience in Eorzea, consider supporting development:
+`pluginmaster.json` is automatically aggregated every hour from each plugin's manifest defined in [`sources.json`](sources.json) via GitHub Actions ([`sync-plugins.yml`](.github/workflows/sync-plugins.yml)).
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20on%20Ko--fi-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/n0way02)
+---
+
+## Support
+
+Visit **[n0way Plugins Hub](https://n0wayplugins.discloud.app)** or support ongoing development on **[Ko-fi](https://ko-fi.com/n0way02)**!
