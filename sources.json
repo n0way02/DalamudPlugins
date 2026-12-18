@@ -59,5 +59,13 @@
       "RepoUrl": "https://github.com/n0way02/HousingFrenzy",
       "DalamudApiLevel": 15
     }
+  },
+  {
+    "name": "TexFrenzy",
+    "url": "https://raw.githubusercontent.com/n0way02/TexFrenzy/main/pluginmaster.json",
+    "defaults": {
+      "RepoUrl": "https://github.com/n0way02/TexFrenzy",
+      "DalamudApiLevel": 15
+    }
   }
 ]
