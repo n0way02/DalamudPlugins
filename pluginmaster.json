@@ -12,7 +12,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/FateFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/FateFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/FateFrenzy",
-    "DownloadCount": 360,
+    "DownloadCount": 369,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/FateFrenzy/main/FateFrenzy/Images/Icon.png",
     "Tags": [
       "FATE",
@@ -57,7 +57,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/SubFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/SubFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/SubFrenzy",
-    "DownloadCount": 13,
+    "DownloadCount": 15,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/SubFrenzy/main/images/icon.png",
     "Tags": [
       "Submarine",
@@ -82,7 +82,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/FriendListFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/FriendListFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/FriendListFrenzy",
-    "DownloadCount": 37,
+    "DownloadCount": 38,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/FriendListFrenzy/main/images/icon.png",
     "Tags": [
       "Friend",
@@ -107,7 +107,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/PetFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/PetFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/PetFrenzy",
-    "DownloadCount": 253,
+    "DownloadCount": 254,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/PetFrenzy/main/images/icon.png",
     "Tags": [
       "Pet",
@@ -135,7 +135,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/FrenzyTweaks",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/FrenzyTweaks",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/FrenzyTweaks",
-    "DownloadCount": 24,
+    "DownloadCount": 25,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/FrenzyTweaks/main/images/icon.png",
     "Tags": [
       "Tweaks",
@@ -188,7 +188,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/TexFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/TexFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/TexFrenzy",
-    "DownloadCount": 10,
+    "DownloadCount": 12,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/TexFrenzy/main/images/icon.png",
     "Tags": [
       "Texture",
