@@ -12,7 +12,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/FateFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/FateFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/FateFrenzy",
-    "DownloadCount": 735,
+    "DownloadCount": 739,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/FateFrenzy/main/FateFrenzy/Images/Icon.png",
     "Tags": [
       "FATE",
@@ -162,7 +162,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/HousingFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/HousingFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/HousingFrenzy",
-    "DownloadCount": 40,
+    "DownloadCount": 41,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/HousingFrenzy/main/images/icon.png",
     "Tags": [
       "Housing",
