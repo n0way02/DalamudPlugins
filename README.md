@@ -8,6 +8,7 @@
 <p align="center">
   <a href="https://n0wayplugins.discloud.app"><img src="https://img.shields.io/badge/Website-n0way_Plugins_Hub-6410C9?style=for-the-badge" alt="n0way Plugins Hub" /></a>
   <img src="https://img.shields.io/badge/Dalamud-API_15-FFE600?style=for-the-badge" alt="API 15" />
+  <a href="https://discord.gg/GPPtXCNzDT"><img src="https://img.shields.io/badge/Discord-Frenzy_Plugins-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://ko-fi.com/n0way02"><img src="https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
   <a href="https://www.patreon.com/cw/n0way02"><img src="https://img.shields.io/badge/Support-Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon" /></a>
 </p>
@@ -50,4 +51,4 @@
 
 ## Support
 
-Visit **[n0way Plugins Hub](https://n0wayplugins.discloud.app)** or support ongoing development on **[Ko-fi](https://ko-fi.com/n0way02)** or **[Patreon](https://www.patreon.com/cw/n0way02)**!
+Visit **[n0way Plugins Hub](https://n0wayplugins.discloud.app)**, join our **[Frenzy Plugins Discord](https://discord.gg/GPPtXCNzDT)**, or support ongoing development on **[Ko-fi](https://ko-fi.com/n0way02)** or **[Patreon](https://www.patreon.com/cw/n0way02)**!
