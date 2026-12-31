@@ -3,8 +3,7 @@
     "Author": "n0way02",
     "Name": "FateFrenzy",
     "InternalName": "FateFrenzy",
-    "AssemblyVersion": "1.9.1.4",
-    "Changelog": "FATE Together stability fix: Leader now keeps sending heartbeats during loading screens, teleports, world travel & heavy navmesh builds, auto-invite runs asynchronously without blocking sync, and automatic room reconnection recovers from brief server hiccups. Also added the official Frenzy Plugins Discord button!",
+    "AssemblyVersion": "1.9.1.3",
     "Punchline": "FATEs, farmed for you with frenzy!",
     "Description": "Farms FATEs for you: tick the zones, and the plugin teleports in, finds active FATEs, and runs them in a loop, with Lifestream support for instance, world, and local crystal navigation.",
     "ApplicableVersion": "any",
@@ -13,7 +12,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/FateFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/FateFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/FateFrenzy",
-    "DownloadCount": 1082,
+    "DownloadCount": 1122,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/FateFrenzy/main/FateFrenzy/Images/Icon.png",
     "Tags": [
       "FATE",
@@ -83,7 +82,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/FriendListFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/FriendListFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/FriendListFrenzy",
-    "DownloadCount": 86,
+    "DownloadCount": 87,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/FriendListFrenzy/main/images/icon.png",
     "Tags": [
       "Friend",
@@ -163,7 +162,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/HousingFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/HousingFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/HousingFrenzy",
-    "DownloadCount": 47,
+    "DownloadCount": 49,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/HousingFrenzy/main/images/icon.png",
     "Tags": [
       "Housing",
