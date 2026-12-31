@@ -12,7 +12,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/FateFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/FateFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/FateFrenzy",
-    "DownloadCount": 1122,
+    "DownloadCount": 1194,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/FateFrenzy/main/FateFrenzy/Images/Icon.png",
     "Tags": [
       "FATE",
@@ -20,7 +20,8 @@
       "Bicolor Gemstones",
       "Date with Destiny",
       "Automation"
-    ]
+    ],
+    "Changelog": "FATE Together stability fix: Leader now keeps sending heartbeats during loading screens, teleports, world travel & heavy navmesh builds, auto-invite runs asynchronously without blocking sync, and automatic room reconnection recovers from brief server hiccups. Also added the official Frenzy Plugins Discord button!"
   },
   {
     "Author": "n0way02",
@@ -82,7 +83,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/FriendListFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/FriendListFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/FriendListFrenzy",
-    "DownloadCount": 87,
+    "DownloadCount": 88,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/FriendListFrenzy/main/images/icon.png",
     "Tags": [
       "Friend",
@@ -107,7 +108,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/PetFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/PetFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/PetFrenzy",
-    "DownloadCount": 332,
+    "DownloadCount": 333,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/PetFrenzy/main/images/icon.png",
     "Tags": [
       "Pet",
@@ -135,7 +136,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/FrenzyTweaks",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/FrenzyTweaks",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/FrenzyTweaks",
-    "DownloadCount": 72,
+    "DownloadCount": 73,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/FrenzyTweaks/main/images/icon.png",
     "Tags": [
       "Tweaks",
@@ -188,7 +189,7 @@
     "DownloadLinkInstall": "https://n0wayplugins.discloud.app/download/TexFrenzy",
     "DownloadLinkTesting": "https://n0wayplugins.discloud.app/download/TexFrenzy",
     "DownloadLinkUpdate": "https://n0wayplugins.discloud.app/download/TexFrenzy",
-    "DownloadCount": 33,
+    "DownloadCount": 34,
     "IconUrl": "https://raw.githubusercontent.com/n0way02/TexFrenzy/main/images/icon.png",
     "Tags": [
       "Texture",
